@@ -1,0 +1,7 @@
+DATABASE_URL=postgresql://roombook:roombook@localhost:5432/roombook
+JWT_SECRET=change_me_to_long_random_string
+JWT_EXPIRES_IN=7d
+PORT=4000
+CORS_ORIGIN=http://localhost:5173
+
+VITE_API_URL=http://localhost:4000
